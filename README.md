@@ -61,6 +61,7 @@ Example output:
 
 - Python
 Displays the encrypted shellcode as a Python-style byte list:
+
 Example output:
     
     Original shellcode:
@@ -74,6 +75,7 @@ Example output:
 
 - C
 Displays the encrypted shellcode as a C-style byte array:
+
 Example output:
     
     Original shellcode:
