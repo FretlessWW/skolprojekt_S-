@@ -50,6 +50,7 @@ Encrypted shellcode is written directly to the output file as binary data.
 No formatted output is printed to the terminal.
 
 Example output:
+        
         Original shellcode:
         0x90, 0x90, 0xcc, 
 
@@ -61,6 +62,7 @@ Example output:
 - Python
 Displays the encrypted shellcode as a Python-style byte list:
 Example output:
+    
     Original shellcode:
     0x90, 0x90, 0xcc, 
 
@@ -73,6 +75,7 @@ Example output:
 - C
 Displays the encrypted shellcode as a C-style byte array:
 Example output:
+    
     Original shellcode:
     0x90, 0x90, 0xcc, 
 
