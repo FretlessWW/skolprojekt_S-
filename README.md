@@ -1,4 +1,4 @@
-# XOR SHellcode Encryptor
+# XOR Shellcode Encryptor
 
 A Python-based CLI-tool for encrypting shellcode as a part of a pentest or red team chain.
 
