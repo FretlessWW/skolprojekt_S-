@@ -32,13 +32,16 @@ python xorcrypt.py --in INPUT --out OUTPUT --key KEY --format FORMAT
 ## Example Commands
 
 Encrypt shellcode using a single-byte hex key:
-python xorcrypt.py --in raw.bin --out encrypted.bin --key 0x41
+
+    python xorcrypt.py --in raw.bin --out encrypted.bin --key 0x41
 
 Encrypt shellcode using a text key and display Python-formatted output:
-python xorcrypt.py --in raw.bin --out encrypted.bin --key secret --format python
+
+    python xorcrypt.py --in raw.bin --out encrypted.bin --key secret --format python
 
 Encrypt shellcode and display C-formatted output:
-python xorcrypt.py --in raw.bin --out encrypted.bin --key 0x41 --format c
+
+    python xorcrypt.py --in raw.bin --out encrypted.bin --key 0x41 --format c
 
 ---
 
